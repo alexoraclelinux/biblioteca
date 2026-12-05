@@ -1,0 +1,6 @@
+CREATE TABLE livros (
+  id      NUMBER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  titulo  VARCHAR2(200) NOT NULL,
+  autor   VARCHAR2(100),
+  ano     NUMBER(4)
+);
